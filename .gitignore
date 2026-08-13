@@ -1,0 +1,19 @@
+# env & secrets
+.env
+.env.local
+.env*.local
+
+# foundry
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+
+# node / next
+node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+*.tsbuildinfo
+
+# misc
+.DS_Store
